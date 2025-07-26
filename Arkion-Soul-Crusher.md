@@ -1,5 +1,5 @@
 ### Arkion Soul Crusher
-![Soul Crusher](https://github.com/Monster-Train-2-Modding-Group/MoreBosses-Reloaded/blob/main/MoreBosses2.Plugin/textures/SIN_Boss_Level3Rage_Titan.png)
+![Soul Crusher](https://github.com/Monster-Train-2-Modding-Group/MoreBosses-Reloaded/blob/main/MoreBosses-Reloaded.Plugin/textures/SIN_Boss_Level3Rage_Titan.png)
 
 #### Description
 A variant of Arkion who when killing one of your units applies Dazed 1 to your units.
