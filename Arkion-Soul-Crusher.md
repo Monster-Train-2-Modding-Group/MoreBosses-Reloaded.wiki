@@ -24,18 +24,23 @@ Covenant #| Attack  | Health
 
 
 #### Battle
+
 This fight is a mix of all 3 Arkion Variants, with the Chosen unit being a new Chosen enemy Chosen Champion.
 Wave information shows Covenant 10 stats.
 
-Wave # | Position 1	      | Position 2                     | Position 3
--------|----------------------|--------------------------------|--------------------
-Wave 1 | Forsaken | Forsaken | Forsaken | Forsaken
-Wave 2 | Chosen Champion | Ominous Acolyte (cov2+) | Lurking Miscreant
-Wave 3 | Flagellant | Fallen Champion | Ominous Acolyte (cov2+)
-Wave 4 | Cowering Sycophant | Flagellant | Lurking Miscreant
-Wave 5 | Chosen Champion | Ominous Acolyte
-Wave 6 | Cowering Sycophant (cov2+) | Arkion
+Wave # | Position 1	            | Position 2              | Position 3              | Position 4
+-------|----------------------------|-------------------------|-------------------------|--------------
+Wave 1 | Forsaken                   | Forsaken                | Forsaken                | Forsaken
+Wave 2 | Chosen Champion            | Ominous Acolyte (cov2+) | Lurking Miscreant       |
+Wave 3 | Flagellant                 | Fallen Champion         | Ominous Acolyte (cov2+) |
+Wave 4 | Cowering Sycophant         | Flagellant              | Lurking Miscreant       |
+Wave 5 | Chosen Champion            | Ominous Acolyte         |                         |
+Wave 6 | Cowering Sycophant (cov2+) | Arkion                  |                         |
 
+#### New Enemies
+
+Chosen Champion.
+Resolve: Gain Rage 3
 
 #### Sin: Soul Crusher
 Arkion has Slay: Apply Dazed 1 to units.
