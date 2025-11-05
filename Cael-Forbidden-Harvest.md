@@ -27,7 +27,7 @@ Wave 4 | Blightbound Guardian       | Forbidden Cherub        | Vicious Axethrow
 Wave 5 | Ravenous Zealot            | Chosen Guardian         | Forbidden Cherub           | Vicious Axethrower
 Wave 6 | Blightbound Guardian       | Forbidden Cherub        | Malevolent Hunter          | Malevolent Hunter
 Wave 7 | Ravenous Zealot            | Forbidden Cherub        | Vicious Axethrower         |
-Wave 1 | Blightbound Guardian       | Forbidden Cherub        | Forbidden Cherub           | Cael
+Wave 8 | Blightbound Guardian       | Forbidden Cherub        | Forbidden Cherub           | Cael
 
 #### New Enemies
 
@@ -39,7 +39,7 @@ Follow-up is a new trigger that fires whenever an ally of the unit deals direct 
 #### Sin: Forbidden Harvest
 Cherubs grant +2 attack to an eater and Multistrike 1 to a non-boss eater.
 
-#### Titan Trial: Soul Crusher II
+#### Titan Trial: Forbidden Harvest II
 Cherubs grant +5 attack to an eater and Multistrike 1 to a non-boss eater.
 
 #### Caels' Behaviour
